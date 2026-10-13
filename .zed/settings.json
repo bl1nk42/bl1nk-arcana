@@ -1,0 +1,58 @@
+{
+  "format_on_save": "on",
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/target/**",
+    "**/rust/target/**",
+    "**/.godot/**",
+    "**/godot/.godot/**"
+  ],
+  "languages": {
+    "Rust": {
+      "format_on_save": "on",
+      "formatter": {
+        "language_server": {
+          "name": "rust-analyzer"
+        }
+      }
+    },
+    "TOML": {
+      "format_on_save": "on"
+    },
+    "GDScript": {
+      "format_on_save": "on"
+    }
+  },
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "check": {
+          "command": "clippy",
+          "allFeatures": true,
+          "allTargets": true
+        },
+        "cargo": {
+          "buildScripts": {
+            "enable": true
+          },
+          "features": "all"
+        },
+        "procMacro": {
+          "enable": true
+        },
+        "files": {
+          "excludeDirs": [
+            "target",
+            "rust/target"
+          ]
+        }
+      }
+    },
+    "godot": {
+      "binary": {
+        "path": "nc",
+        "arguments": ["127.0.0.1", "6005"]
+      }
+    }
+  }
+}

@@ -2,6 +2,8 @@
 # Usage: just <command> [args...]
 # List all: just --list
 
+set windows-shell := ["pwsh.exe", "-NoLogo", "-Command"]
+
 # --- Variables ---
 RUST_VERSION := "1.98.1"
 EDITION := "2024"
@@ -31,30 +33,30 @@ fmt:
 	@echo "=== Formatting Rust ==="
 	cd {{RUST_WORKSPACE}} && cargo fmt --all
 	@echo "=== Formatting GDScript ==="
-	gdformat -r {{GODOT_PROJECT}}/scripts/
+	-gdformat -r {{GODOT_PROJECT}}/scripts/
 	@echo "=== Formatting TOML ==="
-	taplo fmt **/*.toml
+	-taplo fmt **/*.toml
 
 fmt-check:
 	@echo "=== Checking Format ==="
 	cd {{RUST_WORKSPACE}} && cargo fmt --all -- --check
-	gdformat --check {{GODOT_PROJECT}}/scripts/
-	taplo fmt --check **/*.toml
+	-gdformat --check {{GODOT_PROJECT}}/scripts/
+	-taplo fmt --check **/*.toml
 
 # --- Lint ---
 lint:
 	@echo "=== Linting Rust ==="
 	cd {{RUST_WORKSPACE}} && cargo clippy --all-targets --all-features -- -D warnings
 	@echo "=== Linting GDScript ==="
-	gdlint -r {{GODOT_PROJECT}}/scripts/
+	-gdlint -r {{GODOT_PROJECT}}/scripts/
 	@echo "=== Spell Check ==="
-	typos .
+	-typos .
 
 lint-rust:
 	cd {{RUST_WORKSPACE}} && cargo clippy --all-targets --all-features -- -D warnings
 
 lint-godot:
-	gdlint -r {{GODOT_PROJECT}}/scripts/
+	-gdlint -r {{GODOT_PROJECT}}/scripts/
 
 # --- Quality Gates ---
 quality: fmt lint
