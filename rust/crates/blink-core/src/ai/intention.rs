@@ -3,10 +3,7 @@
 
 use serde::{Deserialize, Serialize};
 
-use crate::{
-    ai::{AIAction, AIDecision, BattleUnitSnapshot, Team},
-    pathfinding::GridPos,
-};
+use crate::ai::{AIAction, AIDecision, BattleUnitSnapshot, Team};
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct AIIntention {
@@ -95,13 +92,15 @@ impl IntentionSystem {
                 AIAction::EndTurn => IntentionType::EndTurn,
             },
             target_x: match &decision.action {
-                AIAction::MoveAttack { target_x, target_y, .. }
-                | AIAction::UseSkill { target_x, target_y, .. } => *target_x,
+                AIAction::MoveAttack { target_x, .. } | AIAction::UseSkill { target_x, .. } => {
+                    *target_x
+                },
                 _ => unit.x,
             },
             target_y: match &decision.action {
-                AIAction::MoveAttack { target_x, target_y, .. }
-                | AIAction::UseSkill { target_x, target_y, .. } => *target_y,
+                AIAction::MoveAttack { target_y, .. } | AIAction::UseSkill { target_y, .. } => {
+                    *target_y
+                },
                 _ => unit.y,
             },
             skill_id: match &decision.action {
@@ -115,7 +114,7 @@ impl IntentionSystem {
         self.intentions.push(intention);
     }
 
-    pub fn get_visible_intentions(&self, team: Team) -> Vec<&AIIntention> {
+    pub fn get_visible_intentions(&self, _team: Team) -> Vec<&AIIntention> {
         if !self.show_to_player {
             return vec![];
         }
@@ -124,7 +123,7 @@ impl IntentionSystem {
         // Here we show based on team
         self.intentions
             .iter()
-            .filter(|i| {
+            .filter(|_i| {
                 // For now, show all. Could filter by team if needed.
                 true
             })

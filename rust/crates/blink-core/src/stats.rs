@@ -3,9 +3,7 @@
 //! Bonus from Weapon Rank/Skill/Aura/Class are applied externally
 //! via SkillEffect / WeaponAbility / Class modifiers.
 
-use std::collections::HashMap;
-
-use crate::error::{CombatError, StatsError};
+use crate::error::CombatError;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
 pub struct BaseStats {

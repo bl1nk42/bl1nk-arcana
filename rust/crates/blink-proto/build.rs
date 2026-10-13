@@ -1,5 +1,3 @@
-use std::path::PathBuf;
-
 use prost_build::Config;
 
 fn main() {

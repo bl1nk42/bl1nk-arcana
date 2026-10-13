@@ -10,10 +10,9 @@ pub use personality::*;
 use serde::{Deserialize, Serialize};
 
 use crate::{
-    combat::CombatInput,
     error::AIError,
     pathfinding::{Grid, GridPos, MoveType},
-    stats::{BaseStats, CombatModifiers, DamageType, Element},
+    stats::{BaseStats, CombatModifiers},
 };
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -188,7 +187,7 @@ fn decide_defensive(
     unit: &BattleUnitSnapshot,
     reachable: &[(GridPos, i32)],
     allies: &[BattleUnitSnapshot],
-    enemies: &[BattleUnitSnapshot],
+    _enemies: &[BattleUnitSnapshot],
     _grid: &Grid,
     _config: &AIConfig,
 ) -> Result<AIDecision, AIError> {
@@ -447,7 +446,7 @@ mod tests {
         let enemies = vec![make_unit("player1", 7, 7, 60, 18, Team::Player)];
 
         let config = AIConfig { personality: AIPersonality::Defensive, ..Default::default() };
-        let decision = decide_action(&unit, &allies, &enemies, &grid, &config).unwrap();
+        let _decision = decide_action(&unit, &allies, &enemies, &grid, &config).unwrap();
 
         // Should move toward ally1 (low HP)
     }

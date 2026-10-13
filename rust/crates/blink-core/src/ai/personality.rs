@@ -3,8 +3,6 @@
 
 use serde::{Deserialize, Serialize};
 
-use crate::error::AIError;
-
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum AIPersonality {
     Aggressive,
@@ -268,8 +266,7 @@ mod tests {
 
     #[test]
     fn test_adaptive_difficulty_loss_streak() {
-        let mut ad = AdaptiveDifficulty::default();
-        ad.current_difficulty = 1.2;
+        let mut ad = AdaptiveDifficulty { current_difficulty: 1.2, ..Default::default() };
 
         ad.record_loss();
         ad.record_loss();
@@ -303,7 +300,7 @@ mod tests {
     #[test]
     fn test_rewind_system() {
         let mut rs = RewindSystem::new(2);
-        assert!(rs.can_rewind() == false); // no history
+        assert!(!rs.can_rewind()); // no history
 
         rs.save_snapshot(BattleSnapshot {
             turn: 1,

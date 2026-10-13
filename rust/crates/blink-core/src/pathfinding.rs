@@ -106,28 +106,21 @@ impl Grid {
         let start_node = self.node_map.get(&(start.x, start.y))?;
         let goal_node = self.node_map.get(&(goal.x, goal.y))?;
 
-        // Check if goal is passable
-        if move_type == MoveType::Walk {
-            if !self.walkable[goal.y as usize][goal.x as usize] {
-                return None;
-            }
-        } else {
-            if !self.flyable[goal.y as usize][goal.x as usize] {
-                return None;
-            }
+        // ตรวจสอบว่าเป้าหมายสามารถเดินหรือบินไปลงได้หรือไม่
+        if !self.is_passable(goal, move_type) {
+            return None;
         }
 
-        // Custom edge cost function
+        // คำนวณต้นทุนการเดิน: ต้นทุนพื้นฐาน (1) + ค่าหน่วงภูมิประเทศ
+        // กำหนดค่าพื้นที่ผ่านไม่ได้ให้เกิน max_mov เพื่อตัดกิ่งออกและป้องกัน integer overflow จาก i32::MAX ใน A*
+        let impassable_cost = max_mov.saturating_add(10_000);
         let edge_cost = |edge: petgraph::graph::EdgeReference<i32>| {
             let target = edge.target();
             let pos = self.graph[target];
-            let tile_cost = 1 + self.mov_cost[pos.y as usize][pos.x as usize];
-            if move_type == MoveType::Walk && !self.walkable[pos.y as usize][pos.x as usize] {
-                i32::MAX
-            } else if move_type == MoveType::Fly && !self.flyable[pos.y as usize][pos.x as usize] {
-                i32::MAX
+            if !self.is_passable(pos, move_type) {
+                impassable_cost
             } else {
-                tile_cost
+                1 + self.mov_cost[pos.y as usize][pos.x as usize]
             }
         };
 
@@ -176,11 +169,7 @@ impl Grid {
                 let next = edge.target();
                 let pos = self.graph[next];
 
-                let passable = match move_type {
-                    MoveType::Walk => self.walkable[pos.y as usize][pos.x as usize],
-                    MoveType::Fly => self.flyable[pos.y as usize][pos.x as usize],
-                };
-                if !passable {
+                if !self.is_passable(pos, move_type) {
                     continue;
                 }
 
@@ -209,6 +198,14 @@ impl Grid {
         reachable
     }
 
+    // ตรวจสอบว่าช่องตารางสามารถเดินหรือบินผ่านได้ตามประเภทการเคลื่อนที่
+    fn is_passable(&self, pos: GridPos, move_type: MoveType) -> bool {
+        match move_type {
+            MoveType::Walk => self.walkable[pos.y as usize][pos.x as usize],
+            MoveType::Fly => self.flyable[pos.y as usize][pos.x as usize],
+        }
+    }
+
     fn in_bounds(&self, pos: GridPos) -> bool {
         pos.x >= 0 && pos.x < self.width && pos.y >= 0 && pos.y < self.height
     }
@@ -235,16 +232,19 @@ mod tests {
     #[test]
     fn test_blocked_tile() {
         let mut grid = Grid::new(5, 5).unwrap();
-        grid.set_tile(1, 0, false, 0, false); // Block (1,0)
+        // ปิดกั้น (1,0) และช่องข้างเคียงเพื่อตัดทั้งเส้นทางตรงและทางอ้อม
+        grid.set_tile(1, 0, false, 0, false);
+        grid.set_tile(0, 1, false, 0, false);
 
         let start = GridPos::new(0, 0);
         let goal = GridPos::new(2, 0);
 
-        // Direct path blocked
+        // เส้นทางถูกปิดกั้นทั้งหมด เดินไปไม่ได้
         let result = grid.find_path(start, goal, 10, MoveType::Walk);
         assert!(result.is_none());
 
-        // But can go around
+        // เปิดทาง (0,1) เพื่อให้อ้อมไปเป้าหมายได้
+        grid.set_tile(0, 1, true, 0, true);
         let goal2 = GridPos::new(2, 1);
         let result2 = grid.find_path(start, goal2, 10, MoveType::Walk);
         assert!(result2.is_some());
@@ -253,16 +253,19 @@ mod tests {
     #[test]
     fn test_fly_over_mountain() {
         let mut grid = Grid::new(5, 5).unwrap();
-        grid.set_tile(1, 0, false, 0, true); // Mountain: not walkable, but flyable
+        // ปิดกั้นแถวที่ 1 ทั้งหมดเป็นภูเขา ยูนิตเดินเท้าเดินข้ามไม่ได้
+        for x in 0..5 {
+            grid.set_tile(x, 1, false, 0, true);
+        }
 
         let start = GridPos::new(0, 0);
-        let goal = GridPos::new(2, 0);
+        let goal = GridPos::new(0, 2);
 
-        // Walking unit cannot pass
+        // ยูนิตเดินเท้าผ่านไม่ได้
         let result = grid.find_path(start, goal, 10, MoveType::Walk);
         assert!(result.is_none());
 
-        // Flying unit can pass
+        // ยูนิตบินสามารถข้ามสิ่งกีดขวางได้
         let result = grid.find_path(start, goal, 10, MoveType::Fly);
         assert!(result.is_some());
     }
