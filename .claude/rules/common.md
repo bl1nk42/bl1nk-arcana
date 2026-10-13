@@ -9,6 +9,8 @@
 
 ## Change Control
 
+- **Stop and Report Rule**: เมื่อพบปัญหา ข้อผิดพลาด หรือบล็อกเกอร์ใหม่ระหว่างทำงาน ต้องหยุดทันทีและรายงานผู้ใช้ (ปัญหา, สาเหตุ, ผลกระทบ, ทางเลือก) ห้ามแก้ไขเองโดยไม่แจ้งเด็ดขาด
+- **Proactive Persistent Memory Rule**: เมื่อเกิดข้อผิดพลาด ล้มเหลว หรือได้รับการตักเตือน ต้องบันทึกเข้า Persistent Memory (.remember/, .serena/, memory/) ทันที บันทึกปัญหา สาเหตุ แนวทางป้องกัน และรอบนับการเกิดซ้ำ (Recurrence Count) เพื่อไม่ให้ลืมหลัง context compaction
 - All feature changes require **Change Request** (`/change <details>`)
 - CR must include: Current state, Proposed change, Reason, Impact Analysis, Approval, Rollback Plan
 - No direct implementation without approval
