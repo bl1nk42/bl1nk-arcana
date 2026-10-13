@@ -1,0 +1,37 @@
+{
+  "tour": [
+    {
+      "order": 1,
+      "title": "Project Overview & Rules",
+      "description": "README and core project documentation defining the Tactical RPG loop and strict guidelines.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Game Foundation (PDR & GDD)",
+      "description": "Core source of truth for stats, classes, skills, and combat formula.",
+      "nodeIds": [
+        "document:docs/PDR.md",
+        "document:docs/GDD.md"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Rust Core Extension",
+      "description": "GDExtension module entry point bridging Rust logic to Godot.",
+      "nodeIds": [
+        "file:rust/crates/blink-core/src/lib.rs"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Godot Battle Presentation",
+      "description": "Main tactical battle scene and controller.",
+      "nodeIds": [
+        "file:godot/scripts/battle/BattleController.gd"
+      ]
+    }
+  ]
+}

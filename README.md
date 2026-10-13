@@ -27,13 +27,13 @@ Tactical RPG + Roguelike · Godot 4 + Rust (GDExtension)
 
 | Document | Description |
 | --- | --- |
-| [PDR.md](PDR.md) | Foundation Document (Source of Truth) |
-| [GDD.md](GDD.md) | Game Design — Unit/Stats/Element/Terrain/Combat Formula/Smart AI |
-| [CLASS_TREE.md](CLASS_TREE.md) | Class Tree + Promotion Rules + Skill Unlock Table |
-| [SKILL_SYSTEM.md](SKILL_SYSTEM.md) | Skill Types, CP, Bank, Guard Rule, Aura, Pool |
-| [WEAPON_SYSTEM.md](WEAPON_SYSTEM.md) | Weapon Type, Rank, Ability, Durability |
-| [TASK_PLAN.md](TASK_PLAN.md) | Task Tracker — Phase 1-5 |
-| [CHARACTER_TEMPLATE.md](CHARACTER_TEMPLATE.md) | Character Sheet Template |
+| [docs/PDR.md](docs/PDR.md) | Foundation Document (Source of Truth) |
+| [docs/GDD.md](docs/GDD.md) | Game Design — Unit/Stats/Element/Terrain/Combat Formula/Smart AI |
+| [docs/CLASS_TREE.md](docs/CLASS_TREE.md) | Class Tree + Promotion Rules + Skill Unlock Table |
+| [docs/SKILL_SYSTEM.md](docs/SKILL_SYSTEM.md) | Skill Types, CP, Bank, Guard Rule, Aura, Pool |
+| [docs/WEAPON_SYSTEM.md](docs/WEAPON_SYSTEM.md) | Weapon Type, Rank, Ability, Durability |
+| [docs/TASK_PLAN.md](docs/TASK_PLAN.md) | Task Tracker — Phase 1-5 |
+| [docs/CHARACTER_TEMPLATE.md](docs/CHARACTER_TEMPLATE.md) | Character Sheet Template |
 | [docs/GLOSSARY.md](docs/GLOSSARY.md) | Glossary + Banned Terms |
 | [docs/architecture.md](docs/architecture.md) | Architecture Overview |
 | [docs/CHANGELOG.md](docs/CHANGELOG.md) | Version History |

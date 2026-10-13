@@ -1,0 +1,9 @@
+media/
+exports/
+outputs/
+.work/
+.manus/
+rust/target/
+rust/**/target/
+godot/.godot/
+godot/addons/**/bin/

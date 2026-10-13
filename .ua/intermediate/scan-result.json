@@ -1,0 +1,1000 @@
+{
+  "scriptCompleted": true,
+  "contentDigest": "713d369ec3c86a6142fa5e0fc98ff533a97761323c47311d0623fd0e0d33aad0",
+  "files": [
+    {
+      "path": ".buildkite/pipeline.yml",
+      "language": "yaml",
+      "sizeLines": 242,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".claude/agents/concept-artist.md",
+      "language": "markdown",
+      "sizeLines": 80,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/agents/game-devaloper.md",
+      "language": "markdown",
+      "sizeLines": 168,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/agents/gema-devaloper-master.md",
+      "language": "markdown",
+      "sizeLines": 405,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/agents/technical-architect.md",
+      "language": "markdown",
+      "sizeLines": 97,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/commands/change.md",
+      "language": "markdown",
+      "sizeLines": 54,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/commands/glossary.md",
+      "language": "markdown",
+      "sizeLines": 22,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/commands/prd.md",
+      "language": "markdown",
+      "sizeLines": 21,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/commands/spec.md",
+      "language": "markdown",
+      "sizeLines": 53,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/commands/standup.md",
+      "language": "markdown",
+      "sizeLines": 40,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/commands/ticket.md",
+      "language": "markdown",
+      "sizeLines": 42,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/commands/understand.md",
+      "language": "markdown",
+      "sizeLines": 42,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/memory/2026-09-29_LEARNING.md",
+      "language": "markdown",
+      "sizeLines": 68,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/rules/comment.md",
+      "language": "markdown",
+      "sizeLines": 122,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/rules/common.md",
+      "language": "markdown",
+      "sizeLines": 61,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/rules/godot.md",
+      "language": "markdown",
+      "sizeLines": 125,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".claude/rules/rust.md",
+      "language": "markdown",
+      "sizeLines": 127,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "language": "yaml",
+      "sizeLines": 96,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "language": "yaml",
+      "sizeLines": 131,
+      "fileCategory": "infra"
+    },
+    {
+      "path": ".github/workflows/rust.yml",
+      "language": "yaml",
+      "sizeLines": 22,
+      "fileCategory": "infra"
+    },
+    {
+      "path": ".hermes/game-dev/SOUL.md",
+      "language": "markdown",
+      "sizeLines": 97,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".hermes/game-dev/config.yaml",
+      "language": "yaml",
+      "sizeLines": 106,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".hermes/game-dev/cron/daily-standup.json",
+      "language": "json",
+      "sizeLines": 8,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".hermes/game-dev/cron/weekly-review.json",
+      "language": "json",
+      "sizeLines": 8,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".hermes/game-dev/distribution.yaml",
+      "language": "yaml",
+      "sizeLines": 28,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".hermes/game-dev/mcp.json",
+      "language": "json",
+      "sizeLines": 37,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".hermes/game-dev/skills/blink-arcana-dev/SKILL.md",
+      "language": "markdown",
+      "sizeLines": 98,
+      "fileCategory": "docs"
+    },
+    {
+      "path": ".replit",
+      "language": "unknown",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".zed/settings.json",
+      "language": "json",
+      "sizeLines": 33,
+      "fileCategory": "config"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 95,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "clippy.toml",
+      "language": "toml",
+      "sizeLines": 12,
+      "fileCategory": "config"
+    },
+    {
+      "path": "docker/Dockerfile",
+      "language": "dockerfile",
+      "sizeLines": 35,
+      "fileCategory": "infra"
+    },
+    {
+      "path": "docs/ASSET_PIPELINE.md",
+      "language": "markdown",
+      "sizeLines": 238,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "language": "markdown",
+      "sizeLines": 91,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/CHARACTER_TEMPLATE.md",
+      "language": "markdown",
+      "sizeLines": 140,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/CLASS_TREE.md",
+      "language": "markdown",
+      "sizeLines": 128,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/DESKTOP_MIGRATION.md",
+      "language": "markdown",
+      "sizeLines": 66,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/GDD.md",
+      "language": "markdown",
+      "sizeLines": 209,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/GLOSSARY.md",
+      "language": "markdown",
+      "sizeLines": 43,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/MERGE-REPORT.md",
+      "language": "markdown",
+      "sizeLines": 77,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/PDR.md",
+      "language": "markdown",
+      "sizeLines": 429,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/REPORTS/2026-09-28-game-research-and-asset-options.md",
+      "language": "markdown",
+      "sizeLines": 281,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/REPORTS/2026-09-28-project-audit-and-plan.md",
+      "language": "markdown",
+      "sizeLines": 135,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/REPORTS/audit-map.canvas",
+      "language": "canvas",
+      "sizeLines": 117,
+      "fileCategory": "code"
+    },
+    {
+      "path": "docs/RUNBOOKS/ci_cd_debug.md",
+      "language": "markdown",
+      "sizeLines": 315,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/RUNBOOKS/deployment.md",
+      "language": "markdown",
+      "sizeLines": 208,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/RUNBOOKS/dev_setup.md",
+      "language": "markdown",
+      "sizeLines": 137,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/RUNBOOKS/gdextension_debug.md",
+      "language": "markdown",
+      "sizeLines": 261,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SETUP/CLICKUP-SETUP.md",
+      "language": "markdown",
+      "sizeLines": 424,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SETUP/CONTENT-AUDIT.md",
+      "language": "markdown",
+      "sizeLines": 171,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SETUP/INTEGRATION-SYNC.md",
+      "language": "markdown",
+      "sizeLines": 622,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SETUP/LINEAR-SETUP.md",
+      "language": "markdown",
+      "sizeLines": 744,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SETUP/QUICK-REFERENCE.md",
+      "language": "markdown",
+      "sizeLines": 208,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SKILL_SYSTEM.md",
+      "language": "markdown",
+      "sizeLines": 201,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SPECS/ai_system.md",
+      "language": "markdown",
+      "sizeLines": 204,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SPECS/combat_system.md",
+      "language": "markdown",
+      "sizeLines": 199,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SPECS/data_system.md",
+      "language": "markdown",
+      "sizeLines": 297,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SPECS/gdextension_binding.md",
+      "language": "markdown",
+      "sizeLines": 258,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/SPECS/pathfinding_system.md",
+      "language": "markdown",
+      "sizeLines": 237,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/TASK_PLAN.md",
+      "language": "markdown",
+      "sizeLines": 171,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/VERIFICATION-REPORT.md",
+      "language": "markdown",
+      "sizeLines": 140,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/WEAPON_SYSTEM.md",
+      "language": "markdown",
+      "sizeLines": 108,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/architecture.md",
+      "language": "markdown",
+      "sizeLines": 77,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/decision_audit.csv",
+      "language": "csv",
+      "sizeLines": 10,
+      "fileCategory": "data"
+    },
+    {
+      "path": "docs/decisions/0001-commit-3d1b0b2-scope-creep.md",
+      "language": "markdown",
+      "sizeLines": 42,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "gdlint.toml",
+      "language": "toml",
+      "sizeLines": 50,
+      "fileCategory": "config"
+    },
+    {
+      "path": "godot/addons/blink_core/blink_core.gdextension",
+      "language": "gdextension",
+      "sizeLines": 27,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/addons/blink_core/blink_core.gdextension.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/assets/sprites/units/placeholder.svg.import",
+      "language": "import",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/assets/ui/icon.svg.import",
+      "language": "import",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/project.godot",
+      "language": "godot",
+      "sizeLines": 157,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scenes/battle/BattleScene.tscn",
+      "language": "tscn",
+      "sizeLines": 377,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scenes/units/Unit.tscn",
+      "language": "tscn",
+      "sizeLines": 45,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/AudioManager.gd",
+      "language": "gd",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/AudioManager.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/ClassDatabase.gd",
+      "language": "gd",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/ClassDatabase.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/DataRegistry.gd",
+      "language": "gd",
+      "sizeLines": 137,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/DataRegistry.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/GameManager.gd",
+      "language": "gd",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/GameManager.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/RustCore.gd",
+      "language": "gd",
+      "sizeLines": 236,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/RustCore.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/SaveManager.gd",
+      "language": "gd",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/SaveManager.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/SettingsManager.gd",
+      "language": "gd",
+      "sizeLines": 180,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/autoload/SettingsManager.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/battle/BattleController.gd",
+      "language": "gd",
+      "sizeLines": 354,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/battle/BattleController.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/battle/GridManager.gd",
+      "language": "gd",
+      "sizeLines": 359,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/battle/GridManager.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/battle/UnitManager.gd",
+      "language": "gd",
+      "sizeLines": 279,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/battle/UnitManager.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/ClassResource.gd",
+      "language": "gd",
+      "sizeLines": 121,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/ClassResource.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/ItemResource.gd",
+      "language": "gd",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/ItemResource.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/SkillResource.gd",
+      "language": "gd",
+      "sizeLines": 105,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/SkillResource.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/UnitResource.gd",
+      "language": "gd",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/UnitResource.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/WeaponResource.gd",
+      "language": "gd",
+      "sizeLines": 88,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/resources/WeaponResource.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/ui/UIManager.gd",
+      "language": "gd",
+      "sizeLines": 269,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/ui/UIManager.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/units/Unit.gd",
+      "language": "gd",
+      "sizeLines": 468,
+      "fileCategory": "code"
+    },
+    {
+      "path": "godot/scripts/units/Unit.gd.uid",
+      "language": "uid",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "justfile",
+      "language": "unknown",
+      "sizeLines": 247,
+      "fileCategory": "code"
+    },
+    {
+      "path": "pre-command",
+      "language": "unknown",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "proto/blink_v1.proto",
+      "language": "protobuf",
+      "sizeLines": 331,
+      "fileCategory": "data"
+    },
+    {
+      "path": "replit.md",
+      "language": "markdown",
+      "sizeLines": 6,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "rust-toolchain.toml",
+      "language": "toml",
+      "sizeLines": 5,
+      "fileCategory": "config"
+    },
+    {
+      "path": "rust/.cargo/config.toml",
+      "language": "toml",
+      "sizeLines": 109,
+      "fileCategory": "config"
+    },
+    {
+      "path": "rust/Cargo.toml",
+      "language": "toml",
+      "sizeLines": 24,
+      "fileCategory": "config"
+    },
+    {
+      "path": "rust/crates/blink-cli/Cargo.toml",
+      "language": "toml",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/commands.rs",
+      "language": "rust",
+      "sizeLines": 610,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/main.rs",
+      "language": "rust",
+      "sizeLines": 232,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/templates/ai_spec_template.md",
+      "language": "markdown",
+      "sizeLines": 84,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/templates/combat_spec_template.md",
+      "language": "markdown",
+      "sizeLines": 85,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/templates/data_spec_template.md",
+      "language": "markdown",
+      "sizeLines": 79,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/templates/gdextension_spec_template.md",
+      "language": "markdown",
+      "sizeLines": 84,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/templates/pathfinding_spec_template.md",
+      "language": "markdown",
+      "sizeLines": 84,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/templates/system_spec_template.md",
+      "language": "markdown",
+      "sizeLines": 78,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/templates/ui_spec_template.md",
+      "language": "markdown",
+      "sizeLines": 85,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "rust/crates/blink-cli/src/utils.rs",
+      "language": "rust",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/Cargo.toml",
+      "language": "toml",
+      "sizeLines": 26,
+      "fileCategory": "config"
+    },
+    {
+      "path": "rust/crates/blink-core/src/ai/intention.rs",
+      "language": "rust",
+      "sizeLines": 221,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/src/ai/mod.rs",
+      "language": "rust",
+      "sizeLines": 454,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/src/ai/personality.rs",
+      "language": "rust",
+      "sizeLines": 337,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/src/combat.rs",
+      "language": "rust",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/src/data.rs",
+      "language": "rust",
+      "sizeLines": 387,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/src/error.rs",
+      "language": "rust",
+      "sizeLines": 59,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/src/lib.rs",
+      "language": "rust",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/src/pathfinding.rs",
+      "language": "rust",
+      "sizeLines": 283,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/src/stats.rs",
+      "language": "rust",
+      "sizeLines": 295,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-core/tests/combat_tests.rs",
+      "language": "rust",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-gdext/Cargo.toml",
+      "language": "toml",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "rust/crates/blink-gdext/src/lib.rs",
+      "language": "rust",
+      "sizeLines": 258,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-gdext/src/register.rs",
+      "language": "rust",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-proto/Cargo.toml",
+      "language": "toml",
+      "sizeLines": 18,
+      "fileCategory": "config"
+    },
+    {
+      "path": "rust/crates/blink-proto/build.rs",
+      "language": "rust",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/crates/blink-proto/src/lib.rs",
+      "language": "rust",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "rust/deny.toml",
+      "language": "toml",
+      "sizeLines": 70,
+      "fileCategory": "config"
+    },
+    {
+      "path": "rust/rustfmt.toml",
+      "language": "toml",
+      "sizeLines": 55,
+      "fileCategory": "config"
+    },
+    {
+      "path": "scripts/asset-check.sh",
+      "language": "shell",
+      "sizeLines": 63,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/asset-manifest.sh",
+      "language": "shell",
+      "sizeLines": 131,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/build-linux-x86_64.sh",
+      "language": "shell",
+      "sizeLines": 60,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/build.sh",
+      "language": "shell",
+      "sizeLines": 65,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/deploy.sh",
+      "language": "shell",
+      "sizeLines": 38,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/find-errors.sh",
+      "language": "shell",
+      "sizeLines": 169,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/fmt-fix.sh",
+      "language": "shell",
+      "sizeLines": 90,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/fmt.sh",
+      "language": "shell",
+      "sizeLines": 48,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/lint.sh",
+      "language": "shell",
+      "sizeLines": 47,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/release.sh",
+      "language": "shell",
+      "sizeLines": 227,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/run-replit.sh",
+      "language": "shell",
+      "sizeLines": 22,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/test.sh",
+      "language": "shell",
+      "sizeLines": 55,
+      "fileCategory": "script"
+    },
+    {
+      "path": "taplo.toml",
+      "language": "toml",
+      "sizeLines": 60,
+      "fileCategory": "config"
+    },
+    {
+      "path": "templates/CHARACTER_TEMPLATE.md",
+      "language": "markdown",
+      "sizeLines": 140,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "templates/SKILL_SYSTEM.md",
+      "language": "markdown",
+      "sizeLines": 201,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "typos.toml",
+      "language": "toml",
+      "sizeLines": 288,
+      "fileCategory": "config"
+    }
+  ],
+  "totalFiles": 160,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "large",
+  "failures": [],
+  "stats": {
+    "filesScanned": 160,
+    "byCategory": {
+      "config": 21,
+      "docs": 60,
+      "infra": 3,
+      "code": 62,
+      "data": 2,
+      "script": 12
+    },
+    "byLanguage": {
+      "yaml": 6,
+      "markdown": 60,
+      "json": 4,
+      "unknown": 3,
+      "toml": 13,
+      "dockerfile": 1,
+      "canvas": 1,
+      "csv": 1,
+      "gdextension": 1,
+      "uid": 18,
+      "import": 2,
+      "godot": 1,
+      "tscn": 2,
+      "gd": 17,
+      "protobuf": 1,
+      "rust": 17,
+      "shell": 12
+    }
+  }
+}

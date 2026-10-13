@@ -1,0 +1,1925 @@
+{
+  "nodes": [
+    {
+      "id": "config:.buildkite/pipeline.yml",
+      "type": "config",
+      "name": "pipeline.yml",
+      "filePath": ".buildkite/pipeline.yml",
+      "summary": "config file (242 lines, yaml)",
+      "tags": [
+        "yaml",
+        "config"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.claude/agents/concept-artist.md",
+      "type": "document",
+      "name": "concept-artist.md",
+      "filePath": ".claude/agents/concept-artist.md",
+      "summary": "docs file (80 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/agents/game-devaloper.md",
+      "type": "document",
+      "name": "game-devaloper.md",
+      "filePath": ".claude/agents/game-devaloper.md",
+      "summary": "docs file (168 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/agents/gema-devaloper-master.md",
+      "type": "document",
+      "name": "gema-devaloper-master.md",
+      "filePath": ".claude/agents/gema-devaloper-master.md",
+      "summary": "docs file (405 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.claude/agents/technical-architect.md",
+      "type": "document",
+      "name": "technical-architect.md",
+      "filePath": ".claude/agents/technical-architect.md",
+      "summary": "docs file (97 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/commands/change.md",
+      "type": "document",
+      "name": "change.md",
+      "filePath": ".claude/commands/change.md",
+      "summary": "docs file (54 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/commands/glossary.md",
+      "type": "document",
+      "name": "glossary.md",
+      "filePath": ".claude/commands/glossary.md",
+      "summary": "docs file (22 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/commands/prd.md",
+      "type": "document",
+      "name": "prd.md",
+      "filePath": ".claude/commands/prd.md",
+      "summary": "docs file (21 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/commands/spec.md",
+      "type": "document",
+      "name": "spec.md",
+      "filePath": ".claude/commands/spec.md",
+      "summary": "docs file (53 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/commands/standup.md",
+      "type": "document",
+      "name": "standup.md",
+      "filePath": ".claude/commands/standup.md",
+      "summary": "docs file (40 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/commands/ticket.md",
+      "type": "document",
+      "name": "ticket.md",
+      "filePath": ".claude/commands/ticket.md",
+      "summary": "docs file (42 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/commands/understand.md",
+      "type": "document",
+      "name": "understand.md",
+      "filePath": ".claude/commands/understand.md",
+      "summary": "docs file (42 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/memory/2026-09-29_LEARNING.md",
+      "type": "document",
+      "name": "2026-09-29_LEARNING.md",
+      "filePath": ".claude/memory/2026-09-29_LEARNING.md",
+      "summary": "docs file (68 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/rules/comment.md",
+      "type": "document",
+      "name": "comment.md",
+      "filePath": ".claude/rules/comment.md",
+      "summary": "docs file (122 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/rules/common.md",
+      "type": "document",
+      "name": "common.md",
+      "filePath": ".claude/rules/common.md",
+      "summary": "docs file (61 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/rules/godot.md",
+      "type": "document",
+      "name": "godot.md",
+      "filePath": ".claude/rules/godot.md",
+      "summary": "docs file (125 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.claude/rules/rust.md",
+      "type": "document",
+      "name": "rust.md",
+      "filePath": ".claude/rules/rust.md",
+      "summary": "docs file (127 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.github/dependabot.yml",
+      "type": "config",
+      "name": "dependabot.yml",
+      "filePath": ".github/dependabot.yml",
+      "summary": "config file (96 lines, yaml)",
+      "tags": [
+        "yaml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.github/workflows/ci.yml",
+      "type": "config",
+      "name": "ci.yml",
+      "filePath": ".github/workflows/ci.yml",
+      "summary": "infra file (131 lines, yaml)",
+      "tags": [
+        "yaml",
+        "infra"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.github/workflows/rust.yml",
+      "type": "config",
+      "name": "rust.yml",
+      "filePath": ".github/workflows/rust.yml",
+      "summary": "infra file (22 lines, yaml)",
+      "tags": [
+        "yaml",
+        "infra"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.hermes/game-dev/SOUL.md",
+      "type": "document",
+      "name": "SOUL.md",
+      "filePath": ".hermes/game-dev/SOUL.md",
+      "summary": "docs file (97 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.hermes/game-dev/config.yaml",
+      "type": "config",
+      "name": "config.yaml",
+      "filePath": ".hermes/game-dev/config.yaml",
+      "summary": "config file (106 lines, yaml)",
+      "tags": [
+        "yaml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.hermes/game-dev/cron/daily-standup.json",
+      "type": "config",
+      "name": "daily-standup.json",
+      "filePath": ".hermes/game-dev/cron/daily-standup.json",
+      "summary": "config file (8 lines, json)",
+      "tags": [
+        "json",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.hermes/game-dev/cron/weekly-review.json",
+      "type": "config",
+      "name": "weekly-review.json",
+      "filePath": ".hermes/game-dev/cron/weekly-review.json",
+      "summary": "config file (8 lines, json)",
+      "tags": [
+        "json",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.hermes/game-dev/distribution.yaml",
+      "type": "config",
+      "name": "distribution.yaml",
+      "filePath": ".hermes/game-dev/distribution.yaml",
+      "summary": "config file (28 lines, yaml)",
+      "tags": [
+        "yaml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.hermes/game-dev/mcp.json",
+      "type": "config",
+      "name": "mcp.json",
+      "filePath": ".hermes/game-dev/mcp.json",
+      "summary": "config file (37 lines, json)",
+      "tags": [
+        "json",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.hermes/game-dev/skills/blink-arcana-dev/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".hermes/game-dev/skills/blink-arcana-dev/SKILL.md",
+      "summary": "docs file (98 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.replit",
+      "type": "file",
+      "name": ".replit",
+      "filePath": ".replit",
+      "summary": "code file (46 lines, unknown)",
+      "tags": [
+        "unknown",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:.zed/settings.json",
+      "type": "config",
+      "name": "settings.json",
+      "filePath": ".zed/settings.json",
+      "summary": "config file (33 lines, json)",
+      "tags": [
+        "json",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "docs file (95 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:clippy.toml",
+      "type": "config",
+      "name": "clippy.toml",
+      "filePath": "clippy.toml",
+      "summary": "config file (12 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:docker/Dockerfile",
+      "type": "file",
+      "name": "Dockerfile",
+      "filePath": "docker/Dockerfile",
+      "summary": "infra file (35 lines, dockerfile)",
+      "tags": [
+        "dockerfile",
+        "infra"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/ASSET_PIPELINE.md",
+      "type": "document",
+      "name": "ASSET_PIPELINE.md",
+      "filePath": "docs/ASSET_PIPELINE.md",
+      "summary": "docs file (238 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/CHANGELOG.md",
+      "type": "document",
+      "name": "CHANGELOG.md",
+      "filePath": "docs/CHANGELOG.md",
+      "summary": "docs file (91 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/CHARACTER_TEMPLATE.md",
+      "type": "document",
+      "name": "CHARACTER_TEMPLATE.md",
+      "filePath": "docs/CHARACTER_TEMPLATE.md",
+      "summary": "docs file (140 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/CLASS_TREE.md",
+      "type": "document",
+      "name": "CLASS_TREE.md",
+      "filePath": "docs/CLASS_TREE.md",
+      "summary": "docs file (128 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/DESKTOP_MIGRATION.md",
+      "type": "document",
+      "name": "DESKTOP_MIGRATION.md",
+      "filePath": "docs/DESKTOP_MIGRATION.md",
+      "summary": "docs file (66 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/GDD.md",
+      "type": "document",
+      "name": "GDD.md",
+      "filePath": "docs/GDD.md",
+      "summary": "docs file (209 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/GLOSSARY.md",
+      "type": "document",
+      "name": "GLOSSARY.md",
+      "filePath": "docs/GLOSSARY.md",
+      "summary": "docs file (43 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/MERGE-REPORT.md",
+      "type": "document",
+      "name": "MERGE-REPORT.md",
+      "filePath": "docs/MERGE-REPORT.md",
+      "summary": "docs file (77 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/PDR.md",
+      "type": "document",
+      "name": "PDR.md",
+      "filePath": "docs/PDR.md",
+      "summary": "docs file (429 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/REPORTS/2026-09-28-game-research-and-asset-options.md",
+      "type": "document",
+      "name": "2026-09-28-game-research-and-asset-options.md",
+      "filePath": "docs/REPORTS/2026-09-28-game-research-and-asset-options.md",
+      "summary": "docs file (281 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/REPORTS/2026-09-28-project-audit-and-plan.md",
+      "type": "document",
+      "name": "2026-09-28-project-audit-and-plan.md",
+      "filePath": "docs/REPORTS/2026-09-28-project-audit-and-plan.md",
+      "summary": "docs file (135 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:docs/REPORTS/audit-map.canvas",
+      "type": "file",
+      "name": "audit-map.canvas",
+      "filePath": "docs/REPORTS/audit-map.canvas",
+      "summary": "code file (117 lines, canvas)",
+      "tags": [
+        "canvas",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/RUNBOOKS/ci_cd_debug.md",
+      "type": "document",
+      "name": "ci_cd_debug.md",
+      "filePath": "docs/RUNBOOKS/ci_cd_debug.md",
+      "summary": "docs file (315 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/RUNBOOKS/deployment.md",
+      "type": "document",
+      "name": "deployment.md",
+      "filePath": "docs/RUNBOOKS/deployment.md",
+      "summary": "docs file (208 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/RUNBOOKS/dev_setup.md",
+      "type": "document",
+      "name": "dev_setup.md",
+      "filePath": "docs/RUNBOOKS/dev_setup.md",
+      "summary": "docs file (137 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/RUNBOOKS/gdextension_debug.md",
+      "type": "document",
+      "name": "gdextension_debug.md",
+      "filePath": "docs/RUNBOOKS/gdextension_debug.md",
+      "summary": "docs file (261 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SETUP/CLICKUP-SETUP.md",
+      "type": "document",
+      "name": "CLICKUP-SETUP.md",
+      "filePath": "docs/SETUP/CLICKUP-SETUP.md",
+      "summary": "docs file (424 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SETUP/CONTENT-AUDIT.md",
+      "type": "document",
+      "name": "CONTENT-AUDIT.md",
+      "filePath": "docs/SETUP/CONTENT-AUDIT.md",
+      "summary": "docs file (171 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/SETUP/INTEGRATION-SYNC.md",
+      "type": "document",
+      "name": "INTEGRATION-SYNC.md",
+      "filePath": "docs/SETUP/INTEGRATION-SYNC.md",
+      "summary": "docs file (622 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SETUP/LINEAR-SETUP.md",
+      "type": "document",
+      "name": "LINEAR-SETUP.md",
+      "filePath": "docs/SETUP/LINEAR-SETUP.md",
+      "summary": "docs file (744 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SETUP/QUICK-REFERENCE.md",
+      "type": "document",
+      "name": "QUICK-REFERENCE.md",
+      "filePath": "docs/SETUP/QUICK-REFERENCE.md",
+      "summary": "docs file (208 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SKILL_SYSTEM.md",
+      "type": "document",
+      "name": "SKILL_SYSTEM.md",
+      "filePath": "docs/SKILL_SYSTEM.md",
+      "summary": "docs file (201 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SPECS/ai_system.md",
+      "type": "document",
+      "name": "ai_system.md",
+      "filePath": "docs/SPECS/ai_system.md",
+      "summary": "docs file (204 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SPECS/combat_system.md",
+      "type": "document",
+      "name": "combat_system.md",
+      "filePath": "docs/SPECS/combat_system.md",
+      "summary": "docs file (199 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/SPECS/data_system.md",
+      "type": "document",
+      "name": "data_system.md",
+      "filePath": "docs/SPECS/data_system.md",
+      "summary": "docs file (297 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SPECS/gdextension_binding.md",
+      "type": "document",
+      "name": "gdextension_binding.md",
+      "filePath": "docs/SPECS/gdextension_binding.md",
+      "summary": "docs file (258 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/SPECS/pathfinding_system.md",
+      "type": "document",
+      "name": "pathfinding_system.md",
+      "filePath": "docs/SPECS/pathfinding_system.md",
+      "summary": "docs file (237 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/TASK_PLAN.md",
+      "type": "document",
+      "name": "TASK_PLAN.md",
+      "filePath": "docs/TASK_PLAN.md",
+      "summary": "docs file (171 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/VERIFICATION-REPORT.md",
+      "type": "document",
+      "name": "VERIFICATION-REPORT.md",
+      "filePath": "docs/VERIFICATION-REPORT.md",
+      "summary": "docs file (140 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/WEAPON_SYSTEM.md",
+      "type": "document",
+      "name": "WEAPON_SYSTEM.md",
+      "filePath": "docs/WEAPON_SYSTEM.md",
+      "summary": "docs file (108 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/architecture.md",
+      "type": "document",
+      "name": "architecture.md",
+      "filePath": "docs/architecture.md",
+      "summary": "docs file (77 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:docs/decision_audit.csv",
+      "type": "file",
+      "name": "decision_audit.csv",
+      "filePath": "docs/decision_audit.csv",
+      "summary": "data file (10 lines, csv)",
+      "tags": [
+        "csv",
+        "data"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/decisions/0001-commit-3d1b0b2-scope-creep.md",
+      "type": "document",
+      "name": "0001-commit-3d1b0b2-scope-creep.md",
+      "filePath": "docs/decisions/0001-commit-3d1b0b2-scope-creep.md",
+      "summary": "docs file (42 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:gdlint.toml",
+      "type": "config",
+      "name": "gdlint.toml",
+      "filePath": "gdlint.toml",
+      "summary": "config file (50 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/addons/blink_core/blink_core.gdextension",
+      "type": "file",
+      "name": "blink_core.gdextension",
+      "filePath": "godot/addons/blink_core/blink_core.gdextension",
+      "summary": "code file (27 lines, gdextension)",
+      "tags": [
+        "gdextension",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/addons/blink_core/blink_core.gdextension.uid",
+      "type": "file",
+      "name": "blink_core.gdextension.uid",
+      "filePath": "godot/addons/blink_core/blink_core.gdextension.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/assets/sprites/units/placeholder.svg.import",
+      "type": "file",
+      "name": "placeholder.svg.import",
+      "filePath": "godot/assets/sprites/units/placeholder.svg.import",
+      "summary": "code file (37 lines, import)",
+      "tags": [
+        "import",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/assets/ui/icon.svg.import",
+      "type": "file",
+      "name": "icon.svg.import",
+      "filePath": "godot/assets/ui/icon.svg.import",
+      "summary": "code file (37 lines, import)",
+      "tags": [
+        "import",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/project.godot",
+      "type": "file",
+      "name": "project.godot",
+      "filePath": "godot/project.godot",
+      "summary": "code file (157 lines, godot)",
+      "tags": [
+        "godot",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scenes/battle/BattleScene.tscn",
+      "type": "file",
+      "name": "BattleScene.tscn",
+      "filePath": "godot/scenes/battle/BattleScene.tscn",
+      "summary": "code file (377 lines, tscn)",
+      "tags": [
+        "tscn",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:godot/scenes/units/Unit.tscn",
+      "type": "file",
+      "name": "Unit.tscn",
+      "filePath": "godot/scenes/units/Unit.tscn",
+      "summary": "code file (45 lines, tscn)",
+      "tags": [
+        "tscn",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/AudioManager.gd",
+      "type": "file",
+      "name": "AudioManager.gd",
+      "filePath": "godot/scripts/autoload/AudioManager.gd",
+      "summary": "code file (110 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/AudioManager.gd.uid",
+      "type": "file",
+      "name": "AudioManager.gd.uid",
+      "filePath": "godot/scripts/autoload/AudioManager.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/ClassDatabase.gd",
+      "type": "file",
+      "name": "ClassDatabase.gd",
+      "filePath": "godot/scripts/autoload/ClassDatabase.gd",
+      "summary": "code file (57 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/ClassDatabase.gd.uid",
+      "type": "file",
+      "name": "ClassDatabase.gd.uid",
+      "filePath": "godot/scripts/autoload/ClassDatabase.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/DataRegistry.gd",
+      "type": "file",
+      "name": "DataRegistry.gd",
+      "filePath": "godot/scripts/autoload/DataRegistry.gd",
+      "summary": "code file (137 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/DataRegistry.gd.uid",
+      "type": "file",
+      "name": "DataRegistry.gd.uid",
+      "filePath": "godot/scripts/autoload/DataRegistry.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/GameManager.gd",
+      "type": "file",
+      "name": "GameManager.gd",
+      "filePath": "godot/scripts/autoload/GameManager.gd",
+      "summary": "code file (53 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/GameManager.gd.uid",
+      "type": "file",
+      "name": "GameManager.gd.uid",
+      "filePath": "godot/scripts/autoload/GameManager.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/RustCore.gd",
+      "type": "file",
+      "name": "RustCore.gd",
+      "filePath": "godot/scripts/autoload/RustCore.gd",
+      "summary": "code file (236 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:godot/scripts/autoload/RustCore.gd.uid",
+      "type": "file",
+      "name": "RustCore.gd.uid",
+      "filePath": "godot/scripts/autoload/RustCore.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/SaveManager.gd",
+      "type": "file",
+      "name": "SaveManager.gd",
+      "filePath": "godot/scripts/autoload/SaveManager.gd",
+      "summary": "code file (175 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/SaveManager.gd.uid",
+      "type": "file",
+      "name": "SaveManager.gd.uid",
+      "filePath": "godot/scripts/autoload/SaveManager.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/SettingsManager.gd",
+      "type": "file",
+      "name": "SettingsManager.gd",
+      "filePath": "godot/scripts/autoload/SettingsManager.gd",
+      "summary": "code file (180 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/autoload/SettingsManager.gd.uid",
+      "type": "file",
+      "name": "SettingsManager.gd.uid",
+      "filePath": "godot/scripts/autoload/SettingsManager.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/battle/BattleController.gd",
+      "type": "file",
+      "name": "BattleController.gd",
+      "filePath": "godot/scripts/battle/BattleController.gd",
+      "summary": "code file (354 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:godot/scripts/battle/BattleController.gd.uid",
+      "type": "file",
+      "name": "BattleController.gd.uid",
+      "filePath": "godot/scripts/battle/BattleController.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/battle/GridManager.gd",
+      "type": "file",
+      "name": "GridManager.gd",
+      "filePath": "godot/scripts/battle/GridManager.gd",
+      "summary": "code file (359 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:godot/scripts/battle/GridManager.gd.uid",
+      "type": "file",
+      "name": "GridManager.gd.uid",
+      "filePath": "godot/scripts/battle/GridManager.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/battle/UnitManager.gd",
+      "type": "file",
+      "name": "UnitManager.gd",
+      "filePath": "godot/scripts/battle/UnitManager.gd",
+      "summary": "code file (279 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:godot/scripts/battle/UnitManager.gd.uid",
+      "type": "file",
+      "name": "UnitManager.gd.uid",
+      "filePath": "godot/scripts/battle/UnitManager.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/ClassResource.gd",
+      "type": "file",
+      "name": "ClassResource.gd",
+      "filePath": "godot/scripts/resources/ClassResource.gd",
+      "summary": "code file (121 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/ClassResource.gd.uid",
+      "type": "file",
+      "name": "ClassResource.gd.uid",
+      "filePath": "godot/scripts/resources/ClassResource.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/ItemResource.gd",
+      "type": "file",
+      "name": "ItemResource.gd",
+      "filePath": "godot/scripts/resources/ItemResource.gd",
+      "summary": "code file (112 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/ItemResource.gd.uid",
+      "type": "file",
+      "name": "ItemResource.gd.uid",
+      "filePath": "godot/scripts/resources/ItemResource.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/SkillResource.gd",
+      "type": "file",
+      "name": "SkillResource.gd",
+      "filePath": "godot/scripts/resources/SkillResource.gd",
+      "summary": "code file (105 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/SkillResource.gd.uid",
+      "type": "file",
+      "name": "SkillResource.gd.uid",
+      "filePath": "godot/scripts/resources/SkillResource.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/UnitResource.gd",
+      "type": "file",
+      "name": "UnitResource.gd",
+      "filePath": "godot/scripts/resources/UnitResource.gd",
+      "summary": "code file (82 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/UnitResource.gd.uid",
+      "type": "file",
+      "name": "UnitResource.gd.uid",
+      "filePath": "godot/scripts/resources/UnitResource.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/WeaponResource.gd",
+      "type": "file",
+      "name": "WeaponResource.gd",
+      "filePath": "godot/scripts/resources/WeaponResource.gd",
+      "summary": "code file (88 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/resources/WeaponResource.gd.uid",
+      "type": "file",
+      "name": "WeaponResource.gd.uid",
+      "filePath": "godot/scripts/resources/WeaponResource.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/ui/UIManager.gd",
+      "type": "file",
+      "name": "UIManager.gd",
+      "filePath": "godot/scripts/ui/UIManager.gd",
+      "summary": "code file (269 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:godot/scripts/ui/UIManager.gd.uid",
+      "type": "file",
+      "name": "UIManager.gd.uid",
+      "filePath": "godot/scripts/ui/UIManager.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:godot/scripts/units/Unit.gd",
+      "type": "file",
+      "name": "Unit.gd",
+      "filePath": "godot/scripts/units/Unit.gd",
+      "summary": "code file (468 lines, gd)",
+      "tags": [
+        "gd",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:godot/scripts/units/Unit.gd.uid",
+      "type": "file",
+      "name": "Unit.gd.uid",
+      "filePath": "godot/scripts/units/Unit.gd.uid",
+      "summary": "code file (1 lines, uid)",
+      "tags": [
+        "uid",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:justfile",
+      "type": "file",
+      "name": "justfile",
+      "filePath": "justfile",
+      "summary": "code file (247 lines, unknown)",
+      "tags": [
+        "unknown",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:pre-command",
+      "type": "file",
+      "name": "pre-command",
+      "filePath": "pre-command",
+      "summary": "code file (36 lines, unknown)",
+      "tags": [
+        "unknown",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:proto/blink_v1.proto",
+      "type": "file",
+      "name": "blink_v1.proto",
+      "filePath": "proto/blink_v1.proto",
+      "summary": "data file (331 lines, protobuf)",
+      "tags": [
+        "protobuf",
+        "data"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:replit.md",
+      "type": "document",
+      "name": "replit.md",
+      "filePath": "replit.md",
+      "summary": "docs file (6 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust-toolchain.toml",
+      "type": "config",
+      "name": "rust-toolchain.toml",
+      "filePath": "rust-toolchain.toml",
+      "summary": "config file (5 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust/.cargo/config.toml",
+      "type": "config",
+      "name": "config.toml",
+      "filePath": "rust/.cargo/config.toml",
+      "summary": "config file (109 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust/Cargo.toml",
+      "type": "config",
+      "name": "Cargo.toml",
+      "filePath": "rust/Cargo.toml",
+      "summary": "config file (24 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust/crates/blink-cli/Cargo.toml",
+      "type": "config",
+      "name": "Cargo.toml",
+      "filePath": "rust/crates/blink-cli/Cargo.toml",
+      "summary": "config file (23 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-cli/src/commands.rs",
+      "type": "file",
+      "name": "commands.rs",
+      "filePath": "rust/crates/blink-cli/src/commands.rs",
+      "summary": "code file (610 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:rust/crates/blink-cli/src/main.rs",
+      "type": "file",
+      "name": "main.rs",
+      "filePath": "rust/crates/blink-cli/src/main.rs",
+      "summary": "code file (232 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:rust/crates/blink-cli/src/templates/ai_spec_template.md",
+      "type": "document",
+      "name": "ai_spec_template.md",
+      "filePath": "rust/crates/blink-cli/src/templates/ai_spec_template.md",
+      "summary": "docs file (84 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:rust/crates/blink-cli/src/templates/combat_spec_template.md",
+      "type": "document",
+      "name": "combat_spec_template.md",
+      "filePath": "rust/crates/blink-cli/src/templates/combat_spec_template.md",
+      "summary": "docs file (85 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:rust/crates/blink-cli/src/templates/data_spec_template.md",
+      "type": "document",
+      "name": "data_spec_template.md",
+      "filePath": "rust/crates/blink-cli/src/templates/data_spec_template.md",
+      "summary": "docs file (79 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:rust/crates/blink-cli/src/templates/gdextension_spec_template.md",
+      "type": "document",
+      "name": "gdextension_spec_template.md",
+      "filePath": "rust/crates/blink-cli/src/templates/gdextension_spec_template.md",
+      "summary": "docs file (84 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:rust/crates/blink-cli/src/templates/pathfinding_spec_template.md",
+      "type": "document",
+      "name": "pathfinding_spec_template.md",
+      "filePath": "rust/crates/blink-cli/src/templates/pathfinding_spec_template.md",
+      "summary": "docs file (84 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:rust/crates/blink-cli/src/templates/system_spec_template.md",
+      "type": "document",
+      "name": "system_spec_template.md",
+      "filePath": "rust/crates/blink-cli/src/templates/system_spec_template.md",
+      "summary": "docs file (78 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:rust/crates/blink-cli/src/templates/ui_spec_template.md",
+      "type": "document",
+      "name": "ui_spec_template.md",
+      "filePath": "rust/crates/blink-cli/src/templates/ui_spec_template.md",
+      "summary": "docs file (85 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-cli/src/utils.rs",
+      "type": "file",
+      "name": "utils.rs",
+      "filePath": "rust/crates/blink-cli/src/utils.rs",
+      "summary": "code file (49 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust/crates/blink-core/Cargo.toml",
+      "type": "config",
+      "name": "Cargo.toml",
+      "filePath": "rust/crates/blink-core/Cargo.toml",
+      "summary": "config file (26 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/ai/intention.rs",
+      "type": "file",
+      "name": "intention.rs",
+      "filePath": "rust/crates/blink-core/src/ai/intention.rs",
+      "summary": "code file (221 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/ai/mod.rs",
+      "type": "file",
+      "name": "mod.rs",
+      "filePath": "rust/crates/blink-core/src/ai/mod.rs",
+      "summary": "code file (454 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/ai/personality.rs",
+      "type": "file",
+      "name": "personality.rs",
+      "filePath": "rust/crates/blink-core/src/ai/personality.rs",
+      "summary": "code file (337 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/combat.rs",
+      "type": "file",
+      "name": "combat.rs",
+      "filePath": "rust/crates/blink-core/src/combat.rs",
+      "summary": "code file (185 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/data.rs",
+      "type": "file",
+      "name": "data.rs",
+      "filePath": "rust/crates/blink-core/src/data.rs",
+      "summary": "code file (387 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/error.rs",
+      "type": "file",
+      "name": "error.rs",
+      "filePath": "rust/crates/blink-core/src/error.rs",
+      "summary": "code file (59 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/lib.rs",
+      "type": "file",
+      "name": "lib.rs",
+      "filePath": "rust/crates/blink-core/src/lib.rs",
+      "summary": "code file (18 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/pathfinding.rs",
+      "type": "file",
+      "name": "pathfinding.rs",
+      "filePath": "rust/crates/blink-core/src/pathfinding.rs",
+      "summary": "code file (283 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:rust/crates/blink-core/src/stats.rs",
+      "type": "file",
+      "name": "stats.rs",
+      "filePath": "rust/crates/blink-core/src/stats.rs",
+      "summary": "code file (295 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:rust/crates/blink-core/tests/combat_tests.rs",
+      "type": "file",
+      "name": "combat_tests.rs",
+      "filePath": "rust/crates/blink-core/tests/combat_tests.rs",
+      "summary": "code file (34 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust/crates/blink-gdext/Cargo.toml",
+      "type": "config",
+      "name": "Cargo.toml",
+      "filePath": "rust/crates/blink-gdext/Cargo.toml",
+      "summary": "config file (22 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-gdext/src/lib.rs",
+      "type": "file",
+      "name": "lib.rs",
+      "filePath": "rust/crates/blink-gdext/src/lib.rs",
+      "summary": "code file (258 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:rust/crates/blink-gdext/src/register.rs",
+      "type": "file",
+      "name": "register.rs",
+      "filePath": "rust/crates/blink-gdext/src/register.rs",
+      "summary": "code file (11 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust/crates/blink-proto/Cargo.toml",
+      "type": "config",
+      "name": "Cargo.toml",
+      "filePath": "rust/crates/blink-proto/Cargo.toml",
+      "summary": "config file (18 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-proto/build.rs",
+      "type": "file",
+      "name": "build.rs",
+      "filePath": "rust/crates/blink-proto/build.rs",
+      "summary": "code file (13 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:rust/crates/blink-proto/src/lib.rs",
+      "type": "file",
+      "name": "lib.rs",
+      "filePath": "rust/crates/blink-proto/src/lib.rs",
+      "summary": "code file (5 lines, rust)",
+      "tags": [
+        "rust",
+        "code"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust/deny.toml",
+      "type": "config",
+      "name": "deny.toml",
+      "filePath": "rust/deny.toml",
+      "summary": "config file (70 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:rust/rustfmt.toml",
+      "type": "config",
+      "name": "rustfmt.toml",
+      "filePath": "rust/rustfmt.toml",
+      "summary": "config file (55 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/asset-check.sh",
+      "type": "file",
+      "name": "asset-check.sh",
+      "filePath": "scripts/asset-check.sh",
+      "summary": "script file (63 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/asset-manifest.sh",
+      "type": "file",
+      "name": "asset-manifest.sh",
+      "filePath": "scripts/asset-manifest.sh",
+      "summary": "script file (131 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/build-linux-x86_64.sh",
+      "type": "file",
+      "name": "build-linux-x86_64.sh",
+      "filePath": "scripts/build-linux-x86_64.sh",
+      "summary": "script file (60 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/build.sh",
+      "type": "file",
+      "name": "build.sh",
+      "filePath": "scripts/build.sh",
+      "summary": "script file (65 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/deploy.sh",
+      "type": "file",
+      "name": "deploy.sh",
+      "filePath": "scripts/deploy.sh",
+      "summary": "script file (38 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/find-errors.sh",
+      "type": "file",
+      "name": "find-errors.sh",
+      "filePath": "scripts/find-errors.sh",
+      "summary": "script file (169 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/fmt-fix.sh",
+      "type": "file",
+      "name": "fmt-fix.sh",
+      "filePath": "scripts/fmt-fix.sh",
+      "summary": "script file (90 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/fmt.sh",
+      "type": "file",
+      "name": "fmt.sh",
+      "filePath": "scripts/fmt.sh",
+      "summary": "script file (48 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/lint.sh",
+      "type": "file",
+      "name": "lint.sh",
+      "filePath": "scripts/lint.sh",
+      "summary": "script file (47 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/release.sh",
+      "type": "file",
+      "name": "release.sh",
+      "filePath": "scripts/release.sh",
+      "summary": "script file (227 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/run-replit.sh",
+      "type": "file",
+      "name": "run-replit.sh",
+      "filePath": "scripts/run-replit.sh",
+      "summary": "script file (22 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/test.sh",
+      "type": "file",
+      "name": "test.sh",
+      "filePath": "scripts/test.sh",
+      "summary": "script file (55 lines, shell)",
+      "tags": [
+        "shell",
+        "script"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:taplo.toml",
+      "type": "config",
+      "name": "taplo.toml",
+      "filePath": "taplo.toml",
+      "summary": "config file (60 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:templates/CHARACTER_TEMPLATE.md",
+      "type": "document",
+      "name": "CHARACTER_TEMPLATE.md",
+      "filePath": "templates/CHARACTER_TEMPLATE.md",
+      "summary": "docs file (140 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:templates/SKILL_SYSTEM.md",
+      "type": "document",
+      "name": "SKILL_SYSTEM.md",
+      "filePath": "templates/SKILL_SYSTEM.md",
+      "summary": "docs file (201 lines, markdown)",
+      "tags": [
+        "markdown",
+        "docs"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:typos.toml",
+      "type": "config",
+      "name": "typos.toml",
+      "filePath": "typos.toml",
+      "summary": "config file (288 lines, toml)",
+      "tags": [
+        "toml",
+        "config"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}
