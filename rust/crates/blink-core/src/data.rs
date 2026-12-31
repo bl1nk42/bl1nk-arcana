@@ -7,7 +7,7 @@ use serde::{Deserialize, Serialize};
 
 use crate::{
     error::DataError,
-    stats::{BaseStats, CombatModifiers, UnitStats},
+    stats::{BaseStats, UnitStats},
 };
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -191,7 +191,7 @@ impl DataRegistry {
             let entry = entry.map_err(|e| DataError::UnitNotFound(e.to_string()))?;
             let path = entry.path();
 
-            if path.extension().map_or(false, |ext| ext == "json") {
+            if path.extension().is_some_and(|ext| ext == "json") {
                 let content = fs::read_to_string(&path)
                     .map_err(|e| DataError::UnitNotFound(e.to_string()))?;
                 let data: T = serde_json::from_str(&content)
@@ -235,12 +235,12 @@ impl DataRegistry {
     /// Convert UnitData to runtime UnitStats
     pub fn create_unit_stats(&self, unit_id: &str, level: u8) -> Result<UnitStats, DataError> {
         let data = self.get_unit(unit_id)?;
-        let class_data = self.get_class(&data.class)?;
+        let _class_data = self.get_class(&data.class)?;
 
         let mut stats = data.base_stats;
 
         // Apply growth rates
-        for i in 1..level {
+        for _ in 1..level {
             stats.hp += data.growth_rates.hp;
             stats.atk += data.growth_rates.atk;
             stats.def += data.growth_rates.def;

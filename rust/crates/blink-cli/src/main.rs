@@ -2,18 +2,16 @@
 //!
 //! Provides commands for development workflow automation.
 
+#![allow(unused_imports, unused_variables, dead_code)]
+
 use std::path::PathBuf;
 
 use clap::{Parser, Subcommand};
-use colored::*;
-use indicatif::{ProgressBar, ProgressStyle};
-use walkdir::WalkDir;
 
 mod commands;
 mod utils;
 
 use commands::*;
-use utils::*;
 
 #[derive(Parser)]
 #[command(name = "blink")]

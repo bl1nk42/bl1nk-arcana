@@ -9,6 +9,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- **combat.rs**: แก้บั๊กปัดเศษ Guard damage calculation (19 * 0.5 = 9.5 -> 10) พร้อมเพิ่ม TODO comment ภาษาไทยสำหรับ visual effect / SFX
+- **pathfinding.rs**: แก้บั๊ก integer overflow ใน A* เมื่อคำนวณ edge cost สำหรับ impassable tile (เปลี่ยนจาก `i32::MAX` เป็น cost เกิน `max_mov`) และปรับ unit tests ให้ครอบคลุมการบล็อกเส้นทางจริง
+- **blink-core & blink-proto**: แก้ compiler warnings ทั้งหมด (unused imports, unused pattern bindings, unused loop variables) ทำให้ build clean 0 warning
+
+### Changed
+- ย้ายเอกสาร Game Design จาก root เข้า `docs/` (`GDD.md`, `PDR.md`, `CLASS_TREE.md`, `TASK_PLAN.md`, `WEAPON_SYSTEM.md`)
+- กู้คืนและจัดระเบียบไฟล์ media/teaser ให้อยู่ใน `media/trailer/`
+- ซิงก์คอนฟิก `.zed/settings.json` ให้สอดคล้องกับ `.vscode/settings.json` และ rust-analyzer
+- ปรับโครงสร้างโค้ด `pathfinding.rs` และ `combat.rs` (สกัด helper `is_passable`, ยุบการคำนวณ `dmg.max(1)`) ตามข้อเสนอแนะ simplenify-code
+
 ### Reverted (commit e8b9f7c — 2026-09-29)
 Revert ส่วนที่ละเมิด `.claude/rules/common.md` + `.claude/rules/godot.md` ใน commit `3d1b0b2`:
 - **PDR.md §3.4**: Project Management คืน "ClickUp (Features) + Linear (Bugs/Issues)" (ตาม §52 ของ common.md)

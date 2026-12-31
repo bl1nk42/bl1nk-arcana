@@ -13,6 +13,8 @@ Thumbs.db
 .vscode/*
 !.vscode/launch.json
 !.vscode/settings.json
+.zed/*
+!.zed/settings.json
 *.swp
 *.swo
 
@@ -26,3 +28,6 @@ Thumbs.db
 *.bak
 *.log.tmp
 .cache/
+
+# Local media assets (trailers, clips, work files)
+media/

@@ -38,6 +38,7 @@ pub struct BlinkCombat;
 #[godot_api]
 impl BlinkCombat {
     #[func]
+    #[allow(clippy::too_many_arguments)]
     fn resolve_combat(
         _attacker_stats: Dictionary<Variant, Variant>,
         _defender_stats: Dictionary<Variant, Variant>,
@@ -224,10 +225,10 @@ impl BlinkDataRegistry {
     #[func]
     fn get_unit(&self, id: GString) -> Variant {
         let reg = self.registry.lock().unwrap();
-        if let Some(reg) = reg.as_ref() {
-            if let Ok(unit) = reg.get_unit(&id.to_string()) {
-                return Self::unit_to_variant(unit);
-            }
+        if let Some(reg) = reg.as_ref()
+            && let Ok(unit) = reg.get_unit(&id.to_string())
+        {
+            return Self::unit_to_variant(unit);
         }
         Variant::nil()
     }

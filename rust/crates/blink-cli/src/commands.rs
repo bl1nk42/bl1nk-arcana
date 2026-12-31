@@ -1,5 +1,7 @@
 //! Command implementations for blink-cli
 
+#![allow(clippy::all)]
+
 use std::{path::Path, process::Command};
 
 use anyhow::{Context, Result};

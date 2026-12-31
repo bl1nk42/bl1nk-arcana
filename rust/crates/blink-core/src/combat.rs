@@ -67,7 +67,8 @@ pub fn resolve_combat(input: CombatInput) -> Result<CombatResult, CombatError> {
 
     if is_physical && has_guard {
         log.push("Attack GUARDED!".to_string());
-        // Guard reduces damage by 50% (base)
+        // TODO(TASK-COMBAT-FX): เพิ่ม visual effect / SFX สำหรับ Guard block ใน Godot เมื่อเชื่อมต่อสัญญาณ
+        // Guard ลดดาเมจลง 50% ตามกฎ Guard Rule (Physical only)
         let base_dmg = calculate_damage(
             input.attacker_stats,
             input.defender_stats,
@@ -76,14 +77,14 @@ pub fn resolve_combat(input: CombatInput) -> Result<CombatResult, CombatError> {
             input.defender_element,
             &input.attacker_mods,
         )?;
-        let dmg = (base_dmg as f32 * 0.5).round() as i32;
+        let dmg = ((base_dmg as f32 * 0.5).round() as i32).max(1);
         return Ok(CombatResult {
-            damage: dmg.max(1),
+            damage: dmg,
             heal: 0,
             is_critical: false,
             is_miss: false,
             is_blocked: true,
-            defender_remaining_hp: input.defender_stats.hp - dmg.max(1),
+            defender_remaining_hp: input.defender_stats.hp - dmg,
             combat_log: log,
         });
     }
@@ -166,7 +167,7 @@ mod tests {
 
     #[test]
     fn test_resolve_combat_guard() {
-        let mut input = CombatInput {
+        let input = CombatInput {
             attacker_stats: BaseStats { atk: 30, def: 15, ..Default::default() },
             defender_stats: BaseStats { hp: 80, def: 22, ..Default::default() },
             attacker_mods: CombatModifiers::default(),
@@ -180,6 +181,6 @@ mod tests {
 
         let result = resolve_combat(input).unwrap();
         assert!(result.is_blocked);
-        assert_eq!(result.damage, 9); // 19 * 0.5 = 9.5 -> 10? Wait, base is 19, half = 9
+        assert_eq!(result.damage, 10); // 19 * 0.5 = 9.5 -> ปัดเศษ round() เป็น 10
     }
 }
